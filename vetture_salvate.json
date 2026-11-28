@@ -166,7 +166,7 @@
   },
   "GL868HX": {
     "desc": "<b>JEEP COMPASS (PC) 1.6 MJET II 96KW LIMITED FP</b> | Targa: GL868HX",
-    "options": 0,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/54f85d6c9f2e7704b8cfa4acc9d8abf6312b4ecaf99770cd4016b28e02d57503ad7242df56b2b230faad1e69574ae93f84e6965be1c178612e689ac3efdc45f9"
   },
   "GK881ZN": {
@@ -271,7 +271,7 @@
   },
   "GP834ZV": {
     "desc": "<b>CITROEN C3 (PC) BLUEHDI 100 S&S FEEL VAN FP</b> | Targa: GP834ZV",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/fe76828faed9ab2120a866b0d374ce876ad7d3c9f78eef3df76b9255611b410a3e348a67afc58856ba2b03055dcc8b2883a8725763ae4c8685bdbd6c9d71dc9f"
   },
   "GJ689AD": {
@@ -309,14 +309,9 @@
     "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/6cc63d4c5365fa73092c83b5cb41b50e0d80c465720f19a802709c9ce5234d99e2d424f58a3791f18b1de6bf8e1dc1e4dfdc4c057eaa72d516ad3a2197561077"
   },
-  "GK078FR": {
-    "desc": "<b>BMW X1 xDrive 25e XLine Plus automatico Sport utility vehicle 5-door (Euro 6D)</b> | Targa: GK078FR",
-    "options": 1,
-    "url_foto": "https://auto.nextlane.com/public/player/50922774498785a42423ed3f38c0ede81217e40d68d32280df5be68821369c810a23f3b2dffed7e34b4233c99ed2c3f9ef6b946b92ce0fa22425a0ad064bd3cd"
-  },
   "GJ903YS": {
     "desc": "<b>BMW X1 xDrive 25e Business Advantage automatico Sport utility vehicle 5-door (Euro 6D)</b> | Targa: GJ903YS",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/4dff336adffbf93a7f2622b49ff020b5e6ecb458d3770f39cefff543d851d56cbeb808d1af4cb9bfc05269930f0552c6d387b087efd5cb689b778055f7e44ced"
   },
   "GL553FE": {
@@ -406,7 +401,7 @@
   },
   "GM633VY": {
     "desc": "<b>FIAT 500X 1.0 T3 120cv MT E6D Club Cross over 5-door (Euro 6D)</b> | Targa: GM633VY",
-    "options": 0,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/cac419ee0de87cbc9a80fc58897b36e82c5ed157315db3c22d49788f440c48f1988172e4875f330a9ae775febe36c4665688f460b02355a7d5f6da526da98c5f"
   },
   "GK559ZC": {
@@ -721,7 +716,7 @@
   },
   "GH301YN": {
     "desc": "<b>JEEP RENEGADE CONSIP 1.3 T4 PHEV 190CV LIMITED 4XE AUTO FP</b> | Targa: GH301YN",
-    "options": 2,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/019ec541969d486f05e09f7aa7edcebcc7e1307110b77715db169979d6edb59bcebd29ba412d5814014afdc90089ee22853accb1ec7bb05e645b18a722c7558f"
   },
   "GL481PM": {
@@ -791,7 +786,7 @@
   },
   "GR172EZ": {
     "desc": "<b>CITROEN C3 (PC) BLUEHDI 100 S&S FEEL VAN FP</b> | Targa: GR172EZ",
-    "options": 0,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/35b8eeae6f90fef058bded8d6ff99084a6b45ccf8dc2a9a92e29bd070ffc08e29b829f2d74ffe18add46d6bbd8aa902ae0a84dc0e50995186996f0c534f19e3c"
   },
   "GN024HG": {
@@ -878,11 +873,6 @@
     "desc": "<b>JEEP COMPASS (PC) 1.6 MJET II 96KW LIMITED FP</b> | Targa: GJ096YE",
     "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/d743ada36533d35437abef2260df0948ed0520be4337f801b98b3e219ec558233cb384dcc64a1337ee49caf6602b9ff5ca710b68b155ca9c52733d788b2f545c"
-  },
-  "GN916XC": {
-    "desc": "<b>TOYOTA YARIS CROSS (PC 1.5H (116 CV) E-CVT BUSINESS FP</b> | Targa: GN916XC",
-    "options": 2,
-    "url_foto": "https://auto.nextlane.com/public/player/bea4881c1e7a4a94937d3b53096763b2cbad450ade57d6f047c61580316af6dc1c8308e559655f8505f08b241580dc7255047f8e884f59524be5f546e319d484"
   },
   "GM387YG": {
     "desc": "<b>FORD FOCUS CONSIPAQ1 1.0 ECOBOOST HYB.155CV ST-LINE X AUTO FP</b> | Targa: GM387YG",
