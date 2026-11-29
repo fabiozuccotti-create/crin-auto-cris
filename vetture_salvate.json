@@ -411,7 +411,7 @@
   },
   "GL304PW": {
     "desc": "<b>FORD PUMA 1.0 Ecoboost Hybrid 125CV ST-Line Sport utility vehicle 5-door (Euro 6.2)</b> | Targa: GL304PW",
-    "options": 2,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/355218236a2fce58417bd41ac0e79b8d917de9a5e1d4fd30e0a858c3f209bee7d0bf97fb048064a05d4181f572a0b5ca6ae9168870e9221b81c972209b0aebcd"
   },
   "GL250PS": {
@@ -431,7 +431,7 @@
   },
   "GL270PL": {
     "desc": "<b>SKODA KAMIQ 1.0 TSI 81KW AMBITION Sport utility vehicle 5-door (Euro 6D)</b> | Targa: GL270PL",
-    "options": 0,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/a32a196f6cfc6ed247163d92be795905f59c6f37af7387aaaba9e1f1ca72417cdc4435ed42f7c5c5e88767fda9eaeb1a766beb328ae142e69f95fcd9facddae2"
   },
   "GL253PL": {
@@ -751,7 +751,7 @@
   },
   "GW240ES": {
     "desc": "<b>VOLVO XC40 B3 AUTOMATICO CORE N1 FP</b> | Targa: GW240ES",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/dbfdc984d909d001b75f8f1e3d10d70c2556ed09c916a0dc8da65042d6b109307404ae806fbd6f9d1e997be6b42c08fc045fee594d67ff0b25fbc9702fd9cca6"
   },
   "GP665SW": {
