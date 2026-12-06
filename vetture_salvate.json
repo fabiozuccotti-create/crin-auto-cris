@@ -34,20 +34,10 @@
     "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/132294543296f842e7bbf6437e55fbc6e2dcc9bf1afa18f55010e96cda5e6027be2eebbcb6b24ab69066b6f8d24c5a04f890a0529d2dd440b686da5ae0aab424"
   },
-  "GK961ZY": {
-    "desc": "<b>CITRO\u00cbN C3 PureTech 83 S&S Feel Neo patentati Hatchback 5-door (Euro 6D)</b> | Targa: GK961ZY",
-    "options": 2,
-    "url_foto": "https://auto.nextlane.com/public/player/9803f07bc77a1cb136e907b44ccefadfca5a49e01f3db1f2ad3dc01dccac379a527799aa9b096c00a3f16c442a298a9e87e0472e2e4870ed4c6e164c7c6298b3"
-  },
   "GK185ZR": {
     "desc": "<b>CITRO\u00cbN C3 PureTech 83 S&S Feel Neo patentati Hatchback 5-door (Euro 6D)</b> | Targa: GK185ZR",
     "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/28d2288f7e9327c4d4b799f4f0f8ef49199055da8d935340215f8c75207677c00856891fd8f9ca0e2b0ca3889e11f07643a4c8ba12c3b5046092afd4aacdf638"
-  },
-  "GK083ZN": {
-    "desc": "<b>CITRO\u00cbN C3 PureTech 83 S&S Feel Neo patentati Hatchback 5-door (Euro 6D)</b> | Targa: GK083ZN",
-    "options": 1,
-    "url_foto": "https://auto.nextlane.com/public/player/aa284153f0fd1ea8a777673740f1e1c72cb518c3294779c2ac819798fc7a0327627a8a76f67b5a4ecb498579f97b5f6fe6446cabc5fdad840ee1b607f3e3de59"
   },
   "GL953EX": {
     "desc": "<b>CITRO\u00cbN C3 PureTech 83 S&S Feel Neo patentati Hatchback 5-door (Euro 6D)</b> | Targa: GL953EX",
@@ -249,11 +239,6 @@
     "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/35b8eeae6f90fef058bded8d6ff99084a6b45ccf8dc2a9a92e29bd070ffc08e29b829f2d74ffe18add46d6bbd8aa902ae0a84dc0e50995186996f0c534f19e3c"
   },
-  "GM289VZ": {
-    "desc": "<b>VOLKSWAGEN TIGUAN (PC) 1.5 TSI ACT 110KW LIFE DSG</b> | Targa: GM289VZ",
-    "options": 1,
-    "url_foto": "https://auto.nextlane.com/public/player/0a934554327d2b53fa0501dd72c6ec02111b2b6ddb1baf6107dd90c30476b0a01b10ab9ae085f18a9cf5cac92bd0507c2d0f16c2ba43bc05aa6268e5f47d3407"
-  },
   "GP123TF": {
     "desc": "<b>BMW Z4 2.0 SDRIVE 20I M SPORT FP</b> | Targa: GP123TF",
     "options": 2,
@@ -328,11 +313,6 @@
     "desc": "<b>ALFA ROMEO TONALE 1.6 DIESEL 130CV TCT6 SPRINT FP</b> | Targa: GR078MH",
     "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/37b6ccc6ffdf94df08b41dcc236eb55edac33c4e7d9aa2a68ba6f48b4cb69c44863297e8d5b655336360b59c69a9c72b26d6157bbf7072fc8daceef5aa3d43a6"
-  },
-  "GP834ZV": {
-    "desc": "<b>CITROEN C3 (PC) BLUEHDI 100 S&S FEEL VAN FP</b> | Targa: GP834ZV",
-    "options": 0,
-    "url_foto": "https://auto.nextlane.com/public/player/fe76828faed9ab2120a866b0d374ce876ad7d3c9f78eef3df76b9255611b410a3e348a67afc58856ba2b03055dcc8b2883a8725763ae4c8685bdbd6c9d71dc9f"
   },
   "GJ689AD": {
     "desc": "<b>JEEP RENEGADE CONSIP 1.3 T4 PHEV 190CV LIMITED 4XE AUTO FP</b> | Targa: GJ689AD",
@@ -716,7 +696,7 @@
   },
   "GX140PL": {
     "desc": "<b>NISSAN QASHQAI 1.5 HEV e-Power Acenta Auto Cross over 5-door (Euro 6D)</b> | Targa: GX140PL",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/98832f11f1ba7464dd919881d76e43c3fe4731afa04e5f10f88c58f7aee30fbf8ed8c8697c5047063fa4b910e13975ea2875a722c9c2bfbb7aace8e3e51cfb74"
   },
   "GY752NJ": {
