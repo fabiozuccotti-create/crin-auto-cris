@@ -731,7 +731,7 @@
   },
   "GS739EV": {
     "desc": "<b>RENAULT MEGANE SW N1 1.5 DCI 85KW BLUE EQUILIBRE FP</b> | Targa: GS739EV",
-    "options": 2,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/7764a2a0c8649c2f153decfe43843c9cb1629437c91c299fc579d621c0d954ac28e90f00f8559cd818cc4df2b28e862a4d611d8f16d8985f7fc5e7860474d83a"
   },
   "GR726SH": {
@@ -908,11 +908,6 @@
     "desc": "<b>VOLKSWAGEN TIGUAN (PC) 2.0 TDI SCR 110KW LIFE DSG FP</b> | Targa: GK199ZT",
     "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/5153adfb809eaa4a6b0edd27bf505a3f44852f8b5ce08d4f5075c27fdd28bf6cdc069104277853a2d9ea00d0e092b66ae0a8852263a9b7ff42872d21dccbb063"
-  },
-  "GR820EW": {
-    "desc": "<b>PEUGEOT 3008 (PC) BLUEHDI 130 S&S EAT8 GT AUT. FP</b> | Targa: GR820EW",
-    "options": 2,
-    "url_foto": "https://auto.nextlane.com/public/player/6488df928b1b0eddf79f30b6726e4bfc91c85971dc75b2e4694997dbdffed57d070157a4b91e6a3cd386ede2bead55ea716d1424c37f7475bc850f73972d5532"
   },
   "GL405XC": {
     "desc": "<b>MG ZS (PC) 1.5 VTI-TECH LUXURY FP</b> | Targa: GL405XC",
