@@ -41,7 +41,7 @@
   },
   "GK462ZN": {
     "desc": "<b>CITRO\u00cbN C3 PureTech 83 S&S Feel Neo patentati Hatchback 5-door (Euro 6D)</b> | Targa: GK462ZN",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/6ec7df1b98281a187d7fae7f943903b6f85044254644e6c85cd1537ad264735e3959ab7cb26938b4414c9d70a784bc4442aeb20a11fb268b9086692f4752ed9f"
   },
   "GL084XA": {
@@ -89,15 +89,20 @@
     "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/462f5e58950773c73849068563cb289443b78132636e62e6d892ec5ca6229ec576c49f85d4eee3d893abaadbce84f1c186d4e26c7781c65fa165de09c9fe0569"
   },
-  "GR211MA": {
-    "desc": "<b>AUDI Q3 SPORTBACK 35 TDI S tronic Business Plus Sport utility vehicle 5-door (Euro 6D)</b> | Targa: GR211MA",
-    "options": 1,
-    "url_foto": "https://auto.nextlane.com/public/player/dc031b726bdd46c2d2f77e9a1a5c83f77eee612fae68d03f0b2b4bf5786d6826d7bba77b02c2041fafe1e443d08c53fe24fdef72f1b8f5fdf82389c2364640a4"
+  "GP261MY": {
+    "desc": "<b>ALFA ROMEO TONALE 1.6 Diesel 130cv TCT6 Sprint Sport utility vehicle 5-door (Euro 6D)</b> | Targa: GP261MY",
+    "options": 0,
+    "url_foto": "https://auto.nextlane.com/public/player/02bf154e9a5813eea945534040d0690dab83650b226a68ee34e5e7975c96b5384838a04f29eba0f736439575418a1849714332a2681d4bc9ce3aad5a39a8cbf7"
   },
   "GL576ZV": {
     "desc": "<b>LAND ROVER DEFENDER 2.0Si4 PHEV 404 110 X-Dynamic SE AWD aut Sport utility vehicle 5-door (Euro 6D)</b> | Targa: GL576ZV",
     "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/a41c0e614367e57dd5fe913df8c353264bca7b34d3ebe6654ea4c68395268b8d2eb9a5c5e57c973a425d96b814385a2d6cd0dd150c0b59b83fb45b5377caa179"
+  },
+  "GN083LP": {
+    "desc": "<b>AUDI A5 SPORTBACK 40 TDI Business Advanced S tronic</b> | Targa: GN083LP",
+    "options": 1,
+    "url_foto": "https://auto.nextlane.com/public/player/c9d442ac61705c0d506c7e7600ff901d4ac1007988a0e9aace1fde84b548f57c29e61ded5c987f92cae7500a1422a93a18abe6fecdc307cf3e89b7c5c99e39c2"
   },
   "GP915MR": {
     "desc": "<b>FIAT PANDA 1.0 Hybrid S&S 70cv E6.4 Van 4 posti Commercial hatch 5-door</b> | Targa: GP915MR",
@@ -116,7 +121,7 @@
   },
   "GR507FA": {
     "desc": "<b>VOLKSWAGEN GOLF 1.0 eTSI 81kW EVO Life DSG Hatchback 5-door (Euro 6D)</b> | Targa: GR507FA",
-    "options": 2,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/fd044927a6dd96be3acefa93f3e6ee5bfd8ebceec068d1e973567256faa7b5a2b0e45e6f9570e521bda518819c31aa3e54e4fb89b4880dbc835aa019ba1ba64d"
   },
   "GP153AV": {
@@ -148,11 +153,6 @@
     "desc": "<b>VOLVO V60 CROSS COUNT B4 D AWD AUTOM. CORE FP</b> | Targa: GL783SR",
     "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/aaba0643e123a92944bc69ca3cc148cf53d5ba940ed1fcee0dc54bc64d5527b402f006c8f75449e8390550203de66418aafcca92f089101e4d6ab690f86f1949"
-  },
-  "GN460LG": {
-    "desc": "<b>FORD FOCUS CONSIPAQ1 1.0 ECOBOOST HYB.155CV ST-LINE X AUTO FP</b> | Targa: GN460LG",
-    "options": 1,
-    "url_foto": "https://auto.nextlane.com/public/player/d0c4ff8e60b0e94d0384fe2442a73195fc9f7c9f0149241b74bb3b2ce740d473af8462de77f46effce01a79a972319578d3a4967cba66be5a88bd80dcd08e564"
   },
   "GL552PK": {
     "desc": "<b>AUDI Q2 2.0 30 TDI BUSINESS FP</b> | Targa: GL552PK",
@@ -209,10 +209,10 @@
     "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/cdaa899d5a1594b0e34bc8cd37b5f61716da11a497b3c692357e45a1a3dcd36b93d289531a562c51f03f1927c4b8351c5025b3069ca5320fc3695794e1f03131"
   },
-  "GL079XC": {
-    "desc": "<b>KIA SPORTAGE 1.6 CRDI MHEV STYLE 2WD DCT FP</b> | Targa: GL079XC",
-    "options": 2,
-    "url_foto": "https://auto.nextlane.com/public/player/a1374a5dcaa7b752852ec1061fcdb44b2a9a22ea67fdd5e0730dcdffdf68358c9256c32be3d0978409bb519292d4785ad6ae477df0f6c9dbf58c841da7b9a33c"
+  "GP809TJ": {
+    "desc": "<b>PEUGEOT 3008 PURETECH TURBO 130 EAT8 S&S ACTIVE PACK</b> | Targa: GP809TJ",
+    "options": 1,
+    "url_foto": "https://auto.nextlane.com/public/player/55242f190a61fcb48f6eecafcec76d6199e37b30c8fa301ea1003d5db76ec9dbb2837bfd14c3bedbddbb1c49bd8ba7a8efcf778ca38fb5a13143666cef1a95e6"
   },
   "GN455DA": {
     "desc": "<b>VOLKSWAGEN TIGUAN ALLSPACE 2.0 TDI SCR LIFE DSG 4MOTION FP</b> | Targa: GN455DA",
@@ -228,11 +228,6 @@
     "desc": "<b>LANCIA YPSILON (PC) 1.0 FIREFLY 70CV HYBRID SILVER FP</b> | Targa: GS889EB",
     "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/c74b17327d466a66200e694efb8b09ba91ce46021649f19cf166d13aa861927dbe57d9f6e9dd9a2db4a0905449978f0060cdefd7d8dded1ab13a30670dd2830c"
-  },
-  "GM387YG": {
-    "desc": "<b>FORD FOCUS CONSIPAQ1 1.0 ECOBOOST HYB.155CV ST-LINE X AUTO FP</b> | Targa: GM387YG",
-    "options": 2,
-    "url_foto": "https://auto.nextlane.com/public/player/11f874ab7f6dfdf0538f31df3a91eb8e0b840397c7fd4842f95b90fd1c1ad8b71ddd4bae79f994bd5acedddea543b0489b6d6cfad7c48e7e998ec94a8e4eda2c"
   },
   "GS905LS": {
     "desc": "<b>FORD S-MAX (PC) 2.5 BENZ.-FULL HYBR.190 ST-L. B. AUTO 7P F FP</b> | Targa: GS905LS",
@@ -253,6 +248,11 @@
     "desc": "<b>MINI MINI COOPER SE ESSENTIAL</b> | Targa: GS453EE",
     "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/62bff49f11cfed87abed33a8a72cbc3dde3d85dfe59c0cfd687324034d9bca1a3e8e066d0acebab8d6d7bf607e7c745acf134bf8d6aacb343b09efda0205cfc8"
+  },
+  "HC617AY": {
+    "desc": "<b>MERCEDES-BENZ GLC GLC 300de 4M EQ Advanced Sport utility vehicle 5-door (Euro 6D)</b> | Targa: HC617AY",
+    "options": 2,
+    "url_foto": "https://auto.nextlane.com/public/player/e89539919200af092dde2a237587d53913f24d80407c886f47a300eead81d47c1791d15703b445664927bb855923ac2e26de3d4cf68661d1b51208752a327398"
   },
   "HA014KB": {
     "desc": "<b>MERCEDES-BENZ GLA GLA 180 d AMG Line Adv Plus Cross over 5-door (Euro 6E)</b> | Targa: HA014KB",
@@ -384,11 +384,6 @@
     "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/964c7504ff7695574321647644e2b3f70ce34dc5a00e18987265a49472375b938b96755f83dba3d18babbd2cd5d16d463f30cb34a7774b6685272c720a2f8ca2"
   },
-  "GK688FJ": {
-    "desc": "<b>CITRO\u00cbN C3 PureTech 83 S&S Shine Hatchback 5-door (Euro 6D)</b> | Targa: GK688FJ",
-    "options": 1,
-    "url_foto": "https://auto.nextlane.com/public/player/d73b13ececa4d2d14c7f12b969439094573b64416778c8326d727d91d7240bea99eeb64e3c90bed8473571d691cf25f99c051788dafb8fb6aa0bb1449c741d34"
-  },
   "GL536FF": {
     "desc": "<b>AUDI Q5 SPORTBACK 40 TDI Busin. Advanced quattro S tronic Sport utility vehicle 5-door (Euro 6D) mild hybrid</b> | Targa: GL536FF",
     "options": 2,
@@ -451,7 +446,7 @@
   },
   "GK583ZD": {
     "desc": "<b>FIAT PANDA 1.0 FireFly 70cv S&S Hybrid City Life Hatchback 5-door (Euro 6D)</b> | Targa: GK583ZD",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/c16a2f2cda5a850a28d542bd7c51013876307bc1c66d570f0624bf5b777d271476dd1fc650e84763d09e0ad588f9637d418a956851d8ff01f32b13834759f6af"
   },
   "GK598ZK": {
@@ -621,7 +616,7 @@
   },
   "GR654YS": {
     "desc": "<b>FORD MUSTANG MACH-E 269CV Standard Range Sport utility vehicle 5-door</b> | Targa: GR654YS",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/a7150694e47476994d75d8b04a15b63de4d633ce0082907fdf6c91f0f2c06a07f051c0024639179d69579c2688fac7662448cfad6c4d53d5baf0c736bf817b6f"
   },
   "GS728EC": {
@@ -666,7 +661,7 @@
   },
   "GS207ER": {
     "desc": "<b>FORD KUGA 2.5 Benzina FHEV 190CV 2WD ST-Line Aut Sport utility vehicle 5-door (Euro 6D)</b> | Targa: GS207ER",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/43fb5f5303b7743c76ec854b6c006c3208ebda3886dc295480e69de76c9cb06ad0cbdd5815a26ed7186637f558d75c229b14bafabb159c32aee525f39ded1caa"
   },
   "GV133KW": {
@@ -676,7 +671,7 @@
   },
   "FH59344": {
     "desc": "<b>PEUGEOT TWEET FL 125i ALLURE Scooter (Euro 5)</b> | Targa: FH59344",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/f1caea8bd684198968192a2cc2b313ce3b1773965caa757decb75bdcda70af960e76c65609a49020e6293e4edb49888c7d092df3ad3773431a78a57e51f86cc1"
   },
   "GX529PN": {
@@ -741,12 +736,12 @@
   },
   "GR726SH": {
     "desc": "<b>RENAULT CAPTUR 1.6 E-TECH ENGINEERED HEV 105KW AUTO</b> | Targa: GR726SH",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/e8e7714e6d983938d559ae6ff4ea4d2a0fd6ecc5f9942f8f2cdb1c648757f663c963eeea5cb73a2f9c26b848fe41bca08e59dda6f8a048e471ad4f13e02a075e"
   },
   "GN088SB": {
     "desc": "<b>LANCIA YPSILON (PC) 1.0 FIREFLY 70CV S&S HYBRID GOLD FP</b> | Targa: GN088SB",
-    "options": 0,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/d778f338b113440d291b62106fb00e60c8efbbc2462515e2dae7fd68844300c3c7c2abccadd3e6dd2fae314186a71f370e047f76a87d0049937a0db01bed7089"
   },
   "GL590PR": {
@@ -781,7 +776,7 @@
   },
   "GR563SP": {
     "desc": "<b>SSANGYONG KORANDO 1.6 DIESEL DREAM AUTO FP</b> | Targa: GR563SP",
-    "options": 2,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/736173c489720a1301de3f25b9e2fe282b128c699bc343d36244d657f3e144e9a5a308f68953fc651c6a78065619cba7a4d9a60fb1b1fd925f556aa04bb10422"
   },
   "GR307SK": {
@@ -796,7 +791,7 @@
   },
   "GS989VJ": {
     "desc": "<b>RENAULT CLIO (PC) 1.0 SCE 48KW EQUILIBRE FP</b> | Targa: GS989VJ",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/b5031bf98d0f16274fad7a50ba691928355f0fd0ec55615ec077f9991d20bd8f75f5625094c7a8fc37e35753fbdd8511dd034807e7aa0d0a3ce0022eaa88c3e8"
   },
   "GX794HN": {
@@ -896,7 +891,7 @@
   },
   "GS997VJ": {
     "desc": "<b>RENAULT CLIO (PC) 1.0 SCE 48KW EQUILIBRE FP</b> | Targa: GS997VJ",
-    "options": 2,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/1a2de6072eb6de1be8bd6bd0f8c7d39c55c23b053161c460e12af5528212b5f9820e655b5618dd028e847bca936176d70f1e70cffce9c0677d8e172a80a28fae"
   },
   "GJ534AX": {
@@ -931,7 +926,7 @@
   },
   "GP014TC": {
     "desc": "<b>PEUGEOT 5008 (PC) BLUEHDI 130 ALLURE PACK EAT8 S/S AUT. FP</b> | Targa: GP014TC",
-    "options": 0,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/b1c99c25a06aef24e47323fe13a0aa53d2d02c18ee647c19e54a5b2a0b2c33c4a41efeb6fa01fea155a0c84ad0a4e0dda7194677e8d6d4668bd6e7943ec5b2d4"
   },
   "GL405XC": {
@@ -956,7 +951,7 @@
   },
   "GK152GE": {
     "desc": "<b>PEUGEOT 3008 (PC) BLUEHDI 130 EAT8 S&S ALLURE PACK FP</b> | Targa: GK152GE",
-    "options": 1,
+    "options": 2,
     "url_foto": "https://auto.nextlane.com/public/player/3ae66ec7c1513d18cdfbb146e72f366ad631ecabd3cb8a31137c3dff12e55f27d69d86b70366b77c72e445a8810983e36d75b851c7b8e08b4d41de549c145f5a"
   },
   "GV317ZJ": {
