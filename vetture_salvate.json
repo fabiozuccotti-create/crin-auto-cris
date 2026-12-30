@@ -136,7 +136,7 @@
   },
   "GP915MR": {
     "desc": "<b>FIAT PANDA 1.0 Hybrid S&S 70cv E6.4 Van 4 posti Commercial hatch 5-door</b> | Targa: GP915MR",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/260d7c5ecdfbd217462938c76ab27bc349975f086ee219f3f13421090dfdf1facfea27986c293d8d4d4d39fb52a7eb75a1efe3360f89bab08ea86fbce1566bba"
   },
   "GR447MH": {
@@ -161,7 +161,7 @@
   },
   "GR070SJ": {
     "desc": "<b>FIAT PANDA 1.0 Hybrid S&S 70cv E6.4 Van 4 posti Commercial hatch 5-door</b> | Targa: GR070SJ",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/fc34d651761bc59b99cc31afdca49295fe39a56533b68a639d0fbf3ffa9447f576e42314cb9a6e28ed588a1353a1dff6a9d92d737119bd42a62699d98e6e9280"
   },
   "GR185SF": {
@@ -531,7 +531,7 @@
   },
   "GL212HY": {
     "desc": "<b>VOLKSWAGEN TIGUAN 1.5 TSI ACT 110KW Life Sport utility vehicle 5-door (Euro 6D)</b> | Targa: GL212HY",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/570964d9bf66225677ff874526de342f7c3800b0fd42ede87cb88d3ff90101980f3de3dd3e0f5cd2dd17473bc06b5ea9bb8cc5df5c92ca64affc629de648c561"
   },
   "GK719KV": {
@@ -551,13 +551,8 @@
   },
   "GL913PM": {
     "desc": "<b>SKODA KAMIQ 1.0 TSI 70KW AMBITION Sport utility vehicle 5-door (Euro 6D)</b> | Targa: GL913PM",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/ec432d6e1ff23daef474c667f397360d49edfc9fa8c4e989fc2b06b5e65dcc02b22e1ca43b0ac9f79169eceb3f913e103c0d6f0a07ff4651a0757cb6434e9ad6"
-  },
-  "GL528HW": {
-    "desc": "<b>SKODA FABIA 1.0 MPI Evo 59KW AMBITION Hatchback 5-door (Euro 6D)</b> | Targa: GL528HW",
-    "options": 2,
-    "url_foto": "https://auto.nextlane.com/public/player/8f1adca3c80ef66d0f155160cadbb66414985557f465859f86de5f4bf0c21537f25306c91d1b4de73b6bcfe56f6fb94eded0095420aed5d0aa07e7440403fb30"
   },
   "GL290FD": {
     "desc": "<b>SKODA FABIA 1.0 MPI Evo 59KW AMBITION Hatchback 5-door (Euro 6D)</b> | Targa: GL290FD",
@@ -631,7 +626,7 @@
   },
   "GR566VN": {
     "desc": "<b>FIAT PANDA 1.0 Hybrid S&S 70cv E6.4 Van 4 posti Commercial hatch 5-door</b> | Targa: GR566VN",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/6dbf62f8904557b5ec7a11215b1f0714892dcc8a1da88a567375bf73529aaccb233a2c4913933dccb2a7abd79f7a33637094c74e09f8e355b19782ec09223b2e"
   },
   "GR038VH": {
@@ -641,17 +636,17 @@
   },
   "GR498SM": {
     "desc": "<b>FIAT PANDA 1.0 Hybrid S&S 70cv E6.4 Van 4 posti Commercial hatch 5-door</b> | Targa: GR498SM",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/d499376f6d5764e496295fd04d8c9fa1736c4512e06aa23ff69d4901aab6685dc0291b0dd8cda5c3c68a94b085a9c570b1f28cc51cf065918f81062c4ded30d9"
   },
   "GR575VN": {
     "desc": "<b>FIAT PANDA 1.0 Hybrid S&S 70cv E6.4 Van 4 posti Commercial hatch 5-door</b> | Targa: GR575VN",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/7cb3793c95be787794754e8cfc92fcd69623bf517d641a06d2a7d83d6dabc3a184774cc53651155521ede3555879fb03e863299ba547233e56252ec0ddd9ccb8"
   },
   "GR207SF": {
     "desc": "<b>FIAT PANDA 1.0 Hybrid S&S 70cv E6.4 Van 4 posti Commercial hatch 5-door</b> | Targa: GR207SF",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/7f96a45d2111f0921d1b8bd7e09a7e8cb95520d51ac8be598a9fd9e8a6cac86ae9ac45e6c5778347758e60e5b87ba4e7c044da9a5c009ba2d18af5de0dd17340"
   },
   "GR598VN": {
@@ -841,7 +836,7 @@
   },
   "GS989VJ": {
     "desc": "<b>RENAULT CLIO (PC) 1.0 SCE 48KW EQUILIBRE FP</b> | Targa: GS989VJ",
-    "options": 1,
+    "options": 0,
     "url_foto": "https://auto.nextlane.com/public/player/b5031bf98d0f16274fad7a50ba691928355f0fd0ec55615ec077f9991d20bd8f75f5625094c7a8fc37e35753fbdd8511dd034807e7aa0d0a3ce0022eaa88c3e8"
   },
   "GX794HN": {
@@ -1001,7 +996,7 @@
   },
   "GK524RM": {
     "desc": "<b>AUDI Q3 (PC) 35 TDI S TRONIC BUSINESS FP</b> | Targa: GK524RM",
-    "options": 2,
+    "options": 1,
     "url_foto": "https://auto.nextlane.com/public/player/98a6312616a24a9fb7a5e246782beb32759ffe21db836f66a8b5b89c5e1f37ce558db211ce01b84207a601a3b5c2fc5cae3858c1eca8c89680a7a2f5ccac5ef2"
   },
   "GL768WX": {
